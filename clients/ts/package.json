@@ -16,7 +16,7 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.8",
     "typedoc": "^0.28.0",
     "typescript": "^6.0.3"
   },
