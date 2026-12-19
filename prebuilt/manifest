@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-pacwiz (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t913b469f.fd30bfc2.31c18694.0
+abi=913b469f
+signature=fd30bfc2
+impl=31c18694
+version=0.0.0-t913b469f.fd30bfc2.31c18694.0
+release=https://github.com/awesome-os/cap-pacwiz/releases/download/v0.0.0-t913b469f.fd30bfc2.31c18694.0
+source_commit=51cd6c31beded9af09dace4a166c3dad77bbbfbe
+win32_x86_64=26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221
+linux_x86_64=26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221
+linux_aarch64=26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221
+darwin_arm64=26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221

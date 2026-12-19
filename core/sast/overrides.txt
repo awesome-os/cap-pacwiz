@@ -1,5 +1,0 @@
-# semgrep pins mcp==1.29.0 and wcmatch~=8.3; both have advisories (mcp GHSA-qx49-fqc8-xw99 and
-# four more, wcmatch GHSA-53pm-wgxf-c6qf). The fixed versions, checked with semgrep's rule tests
-# and the full CI scan; CI installs this locked set with --no-deps, so pip does not undo them.
-mcp>=1.30.0,<2
-wcmatch>=11.2,<12

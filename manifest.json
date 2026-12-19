@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-pacwiz",
+  "name": "Awesome-OS Pacwiz Sandboxed Execution Capability",
+  "version": "0.0.0-t913b469f.fd30bfc2.31c18694.0",
+  "license": "GPL-3.0-or-later",
+  "author": "awesome-os",
+  "description": "Capability-gated multi-language sandboxed code execution layer derived from rootcoder007/pacwiz for edition-forensic-lab, enforcing read-only evidence mounts, default-deny networking, secret env stripping, resource limits, and optional cap-noqtis ML-DSA-65 execution receipts.",
+  "kinds": [
+    "sandbox",
+    "runtime",
+    "security"
+  ],
+  "isolation": "section",
+  "provides": [
+    "pacwiz.languages",
+    "pacwiz.plan",
+    "pacwiz.exec"
+  ],
+  "requires": [
+    "io.github.awesome-os.cap-noqtis"
+  ],
+  "entryPoints": {
+    "main": "cap/index.mts",
+    "capability": "cap/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "913b469f",
+    "signature": "fd30bfc2",
+    "impl": "31c18694"
+  }
+}

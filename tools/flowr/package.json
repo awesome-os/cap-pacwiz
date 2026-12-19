@@ -1,7 +1,0 @@
-{
-  "private": true,
-  "description": "flowR, for tools/flowr/lint.py (the sast workflow)",
-  "dependencies": {
-    "@eagleoutice/flowr": "2.17.22"
-  }
-}

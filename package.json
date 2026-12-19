@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-pacwiz",
+  "version": "0.0.0-t913b469f.fd30bfc2.31c18694.0",
+  "type": "module",
+  "description": "Awesome-OS Pacwiz Sandboxed Multi-Language Code Execution Capability (edition-forensic-lab)",
+  "exports": {
+    ".": "./cap/index.mts",
+    "./capability": "./cap/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/pacwiz.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "GPL-3.0-or-later"
+}

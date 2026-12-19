@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.manifest.v1+json",
+  "annotations": {
+    "org.opencontainers.image.title": "Awesome-OS Pacwiz Sandboxed Execution Capability",
+    "org.opencontainers.image.version": "0.0.0-t913b469f.fd30bfc2.31c18694.0",
+    "org.opencontainers.image.licenses": "Apache-2.0",
+    "org.opencontainers.image.revision": "51cd6c31beded9af09dace4a166c3dad77bbbfbe",
+    "io.awesome-os.capability.id": "io.github.awesome-os.cap-pacwiz",
+    "io.awesome-os.capability.abi": "913b469f",
+    "io.awesome-os.capability.signature": "fd30bfc2",
+    "io.awesome-os.capability.impl": "31c18694"
+  },
+  "layers": [
+    {
+      "mediaType": "application/vnd.awesome-os.capability.layer.v1+json",
+      "digest": "sha256:26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221",
+      "size": 58350,
+      "annotations": {
+        "io.awesome-os.target": "win32_x86_64"
+      }
+    },
+    {
+      "mediaType": "application/vnd.awesome-os.capability.layer.v1+json",
+      "digest": "sha256:26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221",
+      "size": 58350,
+      "annotations": {
+        "io.awesome-os.target": "linux_x86_64"
+      }
+    },
+    {
+      "mediaType": "application/vnd.awesome-os.capability.layer.v1+json",
+      "digest": "sha256:26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221",
+      "size": 58350,
+      "annotations": {
+        "io.awesome-os.target": "linux_aarch64"
+      }
+    },
+    {
+      "mediaType": "application/vnd.awesome-os.capability.layer.v1+json",
+      "digest": "sha256:26e3b84d13666161f1d372c85ad2441d004b091d58c3494df9fc64eef2e19221",
+      "size": 58350,
+      "annotations": {
+        "io.awesome-os.target": "darwin_arm64"
+      }
+    }
+  ]
+}
